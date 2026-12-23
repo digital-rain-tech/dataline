@@ -159,13 +159,12 @@ Produces a ~1.6MB `.wasm` binary (all dictionaries embedded) that runs entirely 
 
 ## Architecture decisions
 
-Design rationale in `docs/adr/`:
+The [paper](paper/dataline.pdf) explains the main design choices:
 
-- [ADR-003](docs/adr/003-multi-signal-cjk-matching.md) — Multi-signal design and why phonetic-only fails
-- [ADR-010](docs/adr/010-rule-based-matching-architecture.md) — Rule engine vs threshold scoring
-- [ADR-018](docs/adr/018-phased-cluster-first-matching.md) — Phased cluster-first pipeline
-- [ADR-022](docs/adr/022-pool-based-matching-rich-vs-sparse.md) — Pool-based separation design
-- [ADR-024](docs/adr/024-driver-record-selection-and-cluster-merge.md) — Driver record selection and cluster merge
+- Multi-signal design, and the errors a phonetic-only engine misses
+- Rule engine instead of threshold scoring
+- Separate pools for rich and sparse records
+- Phased processing pipeline
 
 ## Reproducibility
 
