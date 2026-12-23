@@ -98,7 +98,7 @@ Record (id, source, fields HashMap)
 All dictionaries are **embedded at compile time** via `include_str!()` — no runtime file I/O:
 - `data/dict_chinese_stroke.txt` — 20,901 stroke decompositions
 - `data/dict_cantonese_jyutping.txt` — 19,482 Jyutping entries
-- `data/hk_gov_romanization.json` — 11,612 HK romanization chars
+- `data/hk_gov_romanization.txt` — 11,612 HK romanization chars
 - `data/STCharacters.txt` / `TSCharacters.txt` — Simplified↔Traditional mappings
 - `data/sample_1m.csv` — 1M synthetic HK records (Git LFS, 148MB)
 
@@ -111,8 +111,8 @@ wasm                  # Browser target (no jieba, no rayon parallelism)
 
 ## Architectural Decisions
 
-ADRs in `/docs/adr/` explain non-obvious choices. Key ones:
-- **ADR-003**: Why three signals (phonetic + visual + normalization) — no single signal is sufficient
-- **ADR-010**: Rule-based over ML scoring — auditable, deterministic, no training data needed
-- **ADR-022**: Pool separation — prevents the sparse-record false-positive flood
-- **ADR-024**: Driver record selection — richness-weighted attractor for cluster merging
+Reasons for the main design choices:
+- **Three signals** (phonetic + visual + normalization) — no single signal is sufficient
+- **Rule-based over ML scoring** — auditable, deterministic, no training data needed
+- **Pool separation** — prevents the sparse-record false-positive flood
+- **Driver record selection** — richness-weighted attractor for cluster merging
