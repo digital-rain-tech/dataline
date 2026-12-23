@@ -154,7 +154,7 @@ Produces a ~1.6MB `.wasm` binary (all dictionaries embedded) that runs entirely 
 |---|---|---|
 | `dict_chinese_stroke.txt` | [FuzzyChinese](https://github.com/Luminoso-AI/FuzzyChinese) | Stroke decompositions, 20,901 chars |
 | `dict_cantonese_jyutping.txt` | [cpp-pinyin](https://github.com/AnyListen/cpp-pinyin) | Cantonese Jyutping, 19,482 chars |
-| `hk_gov_romanization.json` | [cantoroman](https://github.com/cantoroman) | HK Government Romanization, 11,612 chars |
+| `hk_gov_romanization.txt` | [cantoroman](https://github.com/cantoroman) | HK Government Romanization, 11,612 chars |
 | `STCharacters.txt` / `TSCharacters.txt` | [OpenCC](https://github.com/BYVoid/OpenCC) | S↔T mappings, 8,093 entries |
 
 ## Architecture decisions
