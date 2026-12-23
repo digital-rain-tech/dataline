@@ -154,18 +154,17 @@ Produces a ~1.6MB `.wasm` binary (all dictionaries embedded) that runs entirely 
 |---|---|---|
 | `dict_chinese_stroke.txt` | [FuzzyChinese](https://github.com/Luminoso-AI/FuzzyChinese) | Stroke decompositions, 20,901 chars |
 | `dict_cantonese_jyutping.txt` | [cpp-pinyin](https://github.com/AnyListen/cpp-pinyin) | Cantonese Jyutping, 19,482 chars |
-| `hk_gov_romanization.json` | [cantoroman](https://github.com/cantoroman) | HK Government Romanization, 11,612 chars |
+| `hk_gov_romanization.txt` | [cantoroman](https://github.com/cantoroman) | HK Government Romanization, 11,612 chars |
 | `STCharacters.txt` / `TSCharacters.txt` | [OpenCC](https://github.com/BYVoid/OpenCC) | S↔T mappings, 8,093 entries |
 
 ## Architecture decisions
 
-Design rationale in `docs/adr/`:
+The [paper](paper/dataline.pdf) explains the main design choices:
 
-- [ADR-003](docs/adr/003-multi-signal-cjk-matching.md) — Multi-signal design and why phonetic-only fails
-- [ADR-010](docs/adr/010-rule-based-matching-architecture.md) — Rule engine vs threshold scoring
-- [ADR-018](docs/adr/018-phased-cluster-first-matching.md) — Phased cluster-first pipeline
-- [ADR-022](docs/adr/022-pool-based-matching-rich-vs-sparse.md) — Pool-based separation design
-- [ADR-024](docs/adr/024-driver-record-selection-and-cluster-merge.md) — Driver record selection and cluster merge
+- Multi-signal design, and the errors a phonetic-only engine misses
+- Rule engine instead of threshold scoring
+- Separate pools for rich and sparse records
+- Phased processing pipeline
 
 ## Reproducibility
 
